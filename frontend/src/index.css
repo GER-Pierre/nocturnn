@@ -1,0 +1,33 @@
+*{
+	padding:0;
+	margin:0;
+}
+
+html,body{
+	height:100vh;
+  background: linear-gradient(135deg, #1e4620 0%, #2d6930 50%, #0f2810 100%);
+}
+
+main {
+  min-height: 70vh;
+}
+
+header {
+  min-height: 10vh;
+}
+
+nav {
+  min-height: 10vh;
+}
+
+footer {
+  min-height: 10vh;
+
+  display: flex; /* Backend-Check */
+  justify-content: center; /* Backend-Check */
+  align-items:center; /* Backend-Check */
+}
+
+footer p { /* Backend-Check */
+  font-size: 20px;
+}
